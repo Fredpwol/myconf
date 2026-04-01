@@ -1,0 +1,14 @@
+" set compatibility to vim only
+set nocompatible
+
+" set line wrapping
+set wrap
+
+"set file encoding
+set encoding=utf-8
+
+" Show line number
+set number
+
+" Status bar
+set laststatus=2
